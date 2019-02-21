@@ -71,6 +71,7 @@
         story_ids: []
       }
     }
-  }
+  },
+  errors: ['Story title must exist']
 }
 ````
