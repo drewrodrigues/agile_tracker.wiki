@@ -2,6 +2,7 @@
 {
   entities: {
     user: {
+      id: 444,
       email: "drew@example.com",
       session_token "6BbW0pxO0YENxn38HMUbcQ=="
     },
