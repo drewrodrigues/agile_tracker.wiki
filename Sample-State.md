@@ -57,18 +57,18 @@
       },
       3: {
         id: 3,
-        order: 2,
+        order: 3,
         project_id: 17,
         title: "Current"
         story_ids: []
       },
       4: {
         id: 4,
-        order: 2,
+        order: 4,
         project_id: 17,
         title: "Done"
         story_ids: []
-      },
+      }
     }
   }
 }
