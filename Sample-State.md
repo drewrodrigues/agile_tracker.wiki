@@ -29,7 +29,7 @@
         workflow_id: 1
       },
       53: {
-        description: ""
+        description: "",
         id: 53,
         order: 2,
         points: 3,
@@ -59,14 +59,14 @@
         id: 3,
         order: 3,
         project_id: 17,
-        title: "Current"
+        title: "Current",
         story_ids: []
       },
       4: {
         id: 4,
         order: 4,
         project_id: 17,
-        title: "Done"
+        title: "Done",
         story_ids: []
       }
     }
