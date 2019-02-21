@@ -1,0 +1,42 @@
+### 1. Hosting on Heroku
+
+### 2. New account creation, login and guest/demo login.
+* Users can sign in, sign up and logout.
+* Users can use a demo login to test the app.
+* Users can't use certain features without logging in (creating projects & stories).
+
+### 3. Projects
+##### Logged in users can...
+* create projects.
+* view a list of their projects.
+* edit their project.
+
+### 4. Stories
+##### Logged in users can...
+* create a story, within a project, within a workflow.
+  * Selectables:
+    * status: [`Unstarted`, Started, Finished, Delivers, Rejects, Accepted]
+    * story type: [`Feature`, Bug, Chore, Release]
+    * points: [`Unestimated`, 0, 1, 2, 3]
+  * Fillables:
+    * description
+* edit a story.
+* delete a story.
+
+### 5. Story Workflow
+##### Logged in users can...
+###### when story `unstarted`
+* click `start` button on a story to change its status to `started`.
+###### when story `started`
+* click `finish` button to change its status to `finished`.
+###### when story `finished`
+* click `deliver` to change its status to `delivered`.
+###### when story `delivered`
+* click `accept` or `reject` to change its status to one of the two.
+###### when story `rejected`
+* click `restart` to change its status back to `started`.
+
+### 6. Drag & Drop Workflow
+##### Logged in users can...
+* drag and drop stories into another workflow section.
+* drag and drop stories to change their order.
