@@ -39,39 +39,12 @@
         type: "Feature",
         workflow_id: 1
       },
-    },
-
-    workflows: {
-      1: {
-        id: 1,
-        order: 1,
-        project_id: 17,
-        title: "Backlog",
-        story_ids: [52, 53]
-      },
-      2: {
-        id: 2,
-        order: 2,
-        project_id: 17,
-        title: "Icebox",
-        story_ids: []
-      },
-      3: {
-        id: 3,
-        order: 3,
-        project_id: 17,
-        title: "Current",
-        story_ids: []
-      },
-      4: {
-        id: 4,
-        order: 4,
-        project_id: 17,
-        title: "Done",
-        story_ids: []
-      }
     }
   },
-  errors: ['Story title must exist']
+  errors: {
+    projects: ["The project name you entered is already taken"],
+    sessions: ["This email address already exists"],
+    stories: ["Please enter a story title"],
+    users: []
 }
 ````
