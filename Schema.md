@@ -2,8 +2,11 @@
 | Column | data type | details |
 | --- | :---: | --- |
 | `id` | Integer | Not null, primary key |
-| `title` | String | Not null, unique: `(scope: user)` |
+| `title` | String | Not null, unique: `scope: user` |
 | `user_id` | Integer | Not null, foreign key, indexed |
+
+* `user_id` references `Users` table
+* `title` index should be unique within user scope
 
 ### `Stories`
 | Column | Data Type | Details |
@@ -17,6 +20,8 @@
 | `title` | String | Not null |
 | `type` | String | Not null, default: `Feature` |
 | `workflow` | String | Not null |
+
+* `project_id` references `Project` table
 
 ### `Users`
 | Column | Data Type | Details |
