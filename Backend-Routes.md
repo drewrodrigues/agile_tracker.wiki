@@ -17,7 +17,7 @@
 #### `stories`
 > User sign in required
 * Project must belong to user
-  * `POST /api/projects/:projectId/stories` create story under a project with `projectId`
+  * `POST /api/projects/:project_id/stories` create story under a project with `projectId`
 * Story must belong to user
   * `PUT /api/stories/:id` updates story with `id`
   * `DELETE /api/stories/:id` delete story with `id`
