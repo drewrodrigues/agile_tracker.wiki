@@ -10,3 +10,7 @@
 * `/sign-in` SignIn
 * `/dashboard` ProjectIndex
 * `/projects/:id` ProjectShow
+  * WorkflowIndex
+    * WorkflowIndexItem
+      * StoryIndex
+        * StoryIndexItem
