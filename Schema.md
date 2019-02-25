@@ -1,32 +1,32 @@
-### `Projects`
-| Column | data type | details |
+### `projects`
+| column | data type | details |
 | --- | :---: | --- |
-| `id` | Integer | Not null, primary key |
-| `title` | String | Not null, unique: `scope: user` |
-| `user_id` | Integer | Not null, foreign key, indexed |
+| `id` | integer | not null, primary key |
+| `title` | string | not null, unique: `scope: user` |
+| `user_id` | integer | not null, foreign key, indexed |
 
-* `user_id` references `Users` table
+* `user_id` references `users` table
 * `title` index should be unique within user scope
 
-### `Stories`
-| Column | Data Type | Details |
+### `stories`
+| column | data Type | details |
 | --- | :---: | --- |
-| `id` | Integer | Not null, primary key |
-| `description` | String | Not null, default `""` |
-| `order` | Integer |  Not null |
-| `points` | Integer | Not null, default: `Unestimated` |
-| `project_id` | Integer | Not null, foreign key, indexed |
-| `status` | String | Not null, default: `Not started` |
-| `title` | String | Not null |
-| `type` | String | Not null, default: `Feature` |
-| `workflow` | String | Not null |
+| `id` | integer | not null, primary key |
+| `description` | string | not null, default `""` |
+| `order` | integer |  not null |
+| `points` | integer | not null, default: `Unestimated` |
+| `project_id` | integer | not null, foreign key, indexed |
+| `status` | string | not null, default: `Not started` |
+| `title` | string | not null |
+| `type` | string | not null, default: `Feature` |
+| `workflow` | string | not null |
 
-* `project_id` references `Project` table
+* `project_id` references `projects` table
 
-### `Users`
-| Column | Data Type | Details |
+### `users`
+| column | data Type | details |
 | --- | :---: | --- |
-| `id` | Integer | Not null, primary key |
-| `email` | String | Not null, unique, indexed |
-| `password_digest` | String | Not null |
-| `session_token` | String | Not null, unique, indexed |
+| `id` | integer | not null, primary key |
+| `email` | string | not null, unique, indexed |
+| `password_digest` | string | not null |
+| `session_token` | string | not null, unique, indexed |
