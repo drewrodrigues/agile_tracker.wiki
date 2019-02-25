@@ -1,10 +1,9 @@
 ```javascript
 {
   entities: {
-    user: {
+    users: {
       id: 444,
-      email: "drew@example.com",
-      session_token "6BbW0pxO0YENxn38HMUbcQ=="
+      username: "thesimpledev"
     },
 
     projects: {
@@ -16,7 +15,7 @@
         id: 27,
         title: "TripMates"
       }
-    }
+    },
 
     stories: {
       52: {
@@ -27,7 +26,7 @@
         status: "Not started",
         title: "User sign up",
         type: "Feature",
-        workflow_id: 1
+        workflow: "Icebox"
       },
       53: {
         description: "",
@@ -37,14 +36,20 @@
         status: "Not started",
         title: "User login in",
         type: "Feature",
-        workflow_id: 1
+        workflow: "Backlog"
       },
     }
   },
+
   errors: {
     projects: ["The project name you entered is already taken"],
     sessions: ["This email address already exists"],
-    stories: ["Please enter a story title"],
-    users: []
+    stories:  ["Please enter a story title"],
+    users:    ["Invalid username/password"]
+  },
+
+  session: {
+    id: 47
+  }
 }
 ````
