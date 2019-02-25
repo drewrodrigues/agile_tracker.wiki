@@ -4,7 +4,7 @@ An agile project management tool inspired by PivotalTracker
 ### Standard
 #### 1. Hosting on Heroku
 
-#### 2. New account creation, login and guest/demo login
+#### 2. Authentication (2 day)
 - [ ] Users can sign up
 - [ ] Users can sign in
 - [ ] Users can sign out
@@ -14,7 +14,7 @@ An agile project management tool inspired by PivotalTracker
 - [ ] Smooth, bug-free navigation
 - [ ] Adequate and appropriate seeds to demonstrate the feature
 
-#### 3. Projects
+#### 3. Projects (1 day)
 >##### Logged in users can...
 - [ ] create projects
 - [ ] view a list of their projects
@@ -24,7 +24,7 @@ An agile project management tool inspired by PivotalTracker
 - [ ] Smooth, bug-free navigation
 - [ ] Adequate and appropriate seeds to demonstrate the feature
 
-#### 4. Stories
+#### 4. Stories (2 days)
 >##### Logged in users can...
 - [ ] create a story, within a project, within a workflow.
   * Selectables:
@@ -40,7 +40,7 @@ An agile project management tool inspired by PivotalTracker
 - [ ] Smooth, bug-free navigation
 - [ ] Adequate and appropriate seeds to demonstrate the feature
 
-#### 5. Story Workflow
+#### 5. Story Workflow (2 day)
 >##### Logged in users can...
 ###### when story `unstarted`
 - [ ] click `start` button on a story to change its status to `started`
@@ -57,7 +57,7 @@ An agile project management tool inspired by PivotalTracker
 - [ ] Smooth, bug-free navigation
 - [ ] Adequate and appropriate seeds to demonstrate the feature
 
-#### 6. Drag & Drop Workflow
+#### 6. Drag & Drop Workflow (3 days)
 >##### Logged in users can...
 - [ ] drag and drop stories into another workflow section.
 - [ ] drag and drop stories to change their order.
