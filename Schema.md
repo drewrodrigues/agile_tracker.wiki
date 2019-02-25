@@ -15,7 +15,7 @@
 | `project_id` | Integer | Foreign key, not null|
 | `status` | String | Not null, default("Not started") |
 | `title` | String | Not null |
-| `type` | String | Not null |
+| `type` | String | Not null, default("Feature") |
 | `workflow` | String | Not null, index |
 
 #### `Users`
