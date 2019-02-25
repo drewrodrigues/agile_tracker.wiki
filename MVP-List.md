@@ -14,6 +14,9 @@ An agile project management tool inspired by PivotalTracker.
 - [ ] create projects.
 - [ ] view a list of their projects.
 - [ ] edit their project.
+- [ ] Adequate styling
+- [ ] Smooth, bug-free navigation
+- [ ] Adequate and appropriate seeds to demonstrate the feature
 
 #### 4. Stories
 ##### Logged in users can...
@@ -26,6 +29,9 @@ An agile project management tool inspired by PivotalTracker.
     * description
 - [ ] edit a story.
 - [ ] delete a story.
+- [ ] Adequate styling
+- [ ] Smooth, bug-free navigation
+- [ ] Adequate and appropriate seeds to demonstrate the feature
 
 #### 5. Story Workflow
 ##### Logged in users can...
@@ -39,10 +45,16 @@ An agile project management tool inspired by PivotalTracker.
 - [ ] click `accept` or `reject` to change its status to one of the two.
 ###### when story `rejected`
 - [ ] click `restart` to change its status back to `started`.
+- [ ] Adequate styling
+- [ ] Smooth, bug-free navigation
+- [ ] Adequate and appropriate seeds to demonstrate the feature
 
 #### 6. Drag & Drop Workflow
 ##### Logged in users can...
 - [ ] drag and drop stories into another workflow section.
 - [ ] drag and drop stories to change their order.
+- [ ] Adequate styling
+- [ ] Smooth, bug-free navigation
+- [ ] Adequate and appropriate seeds to demonstrate the feature
 
 #### 7. Production Readme
