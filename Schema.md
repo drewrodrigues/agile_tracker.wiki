@@ -9,9 +9,9 @@
 | Column | Data Type | Details |
 | --- | --- | --- |
 | `id` | Integer | Primary key, not null |
-| `description` | String | |
+| `description` | String | Not null, default("") |
 | `order` | Integer |  Not null |
-| `points` | Integer | |
+| `points` | Integer | Not null, default("Unestimated") |
 | `project_id` | Integer | Foreign key, not null|
 | `status` | String | Not null, default("Not started") |
 | `title` | String | Not null |
