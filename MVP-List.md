@@ -9,7 +9,6 @@ An agile project management tool inspired by PivotalTracker
 - [x] Users can sign in
 - [x] Users can sign out
 - [x] Users can use a demo login to test the app
-- [ ] Users can't use certain features without logging in (creating projects & stories)
 - [x] Adequate styling
 - [x] Smooth, bug-free navigation
 - [x] Adequate and appropriate seeds to demonstrate the feature
