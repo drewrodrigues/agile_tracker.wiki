@@ -5,20 +5,21 @@ An agile project management tool inspired by PivotalTracker
 #### 1. Hosting on Heroku
 
 #### 2. Authentication (2 day)
-- [ ] Users can sign up
-- [ ] Users can sign in
-- [ ] Users can sign out
-- [ ] Users can use a demo login to test the app
+- [x] Users can sign up
+- [x] Users can sign in
+- [x] Users can sign out
+- [x] Users can use a demo login to test the app
 - [ ] Users can't use certain features without logging in (creating projects & stories)
-- [ ] Adequate styling
-- [ ] Smooth, bug-free navigation
-- [ ] Adequate and appropriate seeds to demonstrate the feature
+- [x] Adequate styling
+- [x] Smooth, bug-free navigation
+- [x] Adequate and appropriate seeds to demonstrate the feature
 
 #### 3. Projects (1 day)
 >##### Logged in users can...
 - [ ] create projects
 - [ ] view a list of their projects
 - [ ] edit their project
+- [ ] delete their project
 ---
 - [ ] Adequate styling
 - [ ] Smooth, bug-free navigation
