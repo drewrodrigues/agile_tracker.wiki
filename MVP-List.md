@@ -15,14 +15,14 @@ An agile project management tool inspired by PivotalTracker
 
 #### 3. Projects (1.5 days)
 >##### Logged in users can...
-- [ ] create projects
-- [ ] view a list of their projects
-- [ ] edit their project
-- [ ] delete their project
+- [X] create projects
+- [X] view a list of their projects
+- [X] edit their project
+- [X] delete their project
 ---
-- [ ] Adequate styling
-- [ ] Smooth, bug-free navigation
-- [ ] Adequate and appropriate seeds to demonstrate the feature
+- [X] Adequate styling
+- [X] Smooth, bug-free navigation
+- [X] Adequate and appropriate seeds to demonstrate the feature
 
 #### 4. Stories (1.5 days)
 >##### Logged in users can...
