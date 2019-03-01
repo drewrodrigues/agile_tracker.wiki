@@ -13,7 +13,7 @@ An agile project management tool inspired by PivotalTracker
 - [x] Smooth, bug-free navigation
 - [x] Adequate and appropriate seeds to demonstrate the feature
 
-#### 3. Projects (1 day)
+#### 3. Projects (1.5 days)
 >##### Logged in users can...
 - [ ] create projects
 - [ ] view a list of their projects
@@ -24,7 +24,7 @@ An agile project management tool inspired by PivotalTracker
 - [ ] Smooth, bug-free navigation
 - [ ] Adequate and appropriate seeds to demonstrate the feature
 
-#### 4. Stories (2 days)
+#### 4. Stories (1.5 days)
 >##### Logged in users can...
 - [ ] create a story, within a project, within a workflow.
   * Selectables:
