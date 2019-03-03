@@ -26,7 +26,7 @@ An agile project management tool inspired by PivotalTracker
 
 #### 4. Stories (2 days)
 >##### Logged in users can...
-- [ ] create a story, within a project, within a workflow.
+- [X] create a story, within a project, within a workflow.
   * Selectables:
     * status: [`Unstarted`, Started, Finished, Delivers, Rejects, Accepted]
     * story type: [`Feature`, Bug, Chore, Release]
