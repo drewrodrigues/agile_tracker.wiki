@@ -1,6 +1,6 @@
 Welcome to the pivot_track wiki!
 
-Check out the live app [here](https://pivot-track.herokuapp.com/).
+Check out the live app [here](https://agile-tracker.herokuapp.com).
 
 * [Backend Routes](https://github.com/thesimpledev/pivot_track/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/thesimpledev/pivot_track/wiki/Frontend-Routes)
