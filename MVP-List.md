@@ -33,29 +33,29 @@ An agile project management tool inspired by PivotalTracker
     * points: [`Unestimated`, 0, 1, 2, 3]
   * Fillables:
     * description
-- [ ] edit a story
-- [ ] delete a story
+- [X] edit a story
+- [X] delete a story
 ---
-- [ ] Adequate styling
-- [ ] Smooth, bug-free navigation
-- [ ] Adequate and appropriate seeds to demonstrate the feature
+- [X] Adequate styling
+- [X] Smooth, bug-free navigation
+- [X] Adequate and appropriate seeds to demonstrate the feature
 
 #### 5. Story Workflow (1.5 day)
 >##### Logged in users can...
 ###### when story `unstarted`
-- [ ] click `start` button on a story to change its status to `started`
+- [X] click `start` button on a story to change its status to `started`
 ###### when story `started`
-- [ ] click `finish` button to change its status to `finished`
+- [X] click `finish` button to change its status to `finished`
 ###### when story `finished`
-- [ ] click `deliver` to change its status to `delivered`
+- [X] click `deliver` to change its status to `delivered`
 ###### when story `delivered`
-- [ ] click `accept` or `reject` to change its status to one of the two
+- [X] click `accept` or `reject` to change its status to one of the two
 ###### when story `rejected`
-- [ ] click `restart` to change its status back to `started`
+- [X] click `restart` to change its status back to `started`
 ---
-- [ ] Adequate styling
-- [ ] Smooth, bug-free navigation
-- [ ] Adequate and appropriate seeds to demonstrate the feature
+- [X] Adequate styling
+- [X] Smooth, bug-free navigation
+- [X] Adequate and appropriate seeds to demonstrate the feature
 
 #### 6. Drag & Drop Workflow (3 days)
 >##### Logged in users can...
