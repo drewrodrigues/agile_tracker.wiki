@@ -59,11 +59,11 @@ An agile project management tool inspired by PivotalTracker
 
 #### 6. Drag & Drop Workflow (3 days)
 >##### Logged in users can...
-- [ ] drag and drop stories into another workflow section.
-- [ ] drag and drop stories to change their order.
+- [X] drag and drop stories into another workflow section.
+- [X] drag and drop stories to change their order.
 ---
-- [ ] Adequate styling
-- [ ] Smooth, bug-free navigation
-- [ ] Adequate and appropriate seeds to demonstrate the feature
+- [X] Adequate styling
+- [X] Smooth, bug-free navigation
+- [X] Adequate and appropriate seeds to demonstrate the feature
 
 #### 7. Production Readme
