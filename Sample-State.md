@@ -5,7 +5,6 @@
       id: 444,
       username: "thesimpledev"
     },
-
     projects: {
       17: {
         id: 17,
@@ -16,7 +15,6 @@
         title: "TripMates"
       }
     },
-
     stories: {
       52: {
         description: "",
