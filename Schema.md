@@ -6,7 +6,6 @@
 | `user_id` | integer | not null, foreign key, indexed |
 
 * `user_id` references `users` table
-* `title` index should be unique within user scope
 
 ### `stories`
 | column | data Type | details |
